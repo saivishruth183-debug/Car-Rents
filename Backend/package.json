@@ -2,16 +2,26 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
+<<<<<<< HEAD
   "main": "app.js",
   "type": "module",
   "scripts": {
     "server": "nodemon app.js",
     "start": "node app.js"
   },
+=======
+  "main": "server.js",
+  "scripts": {
+    "server": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "type": "module",
+>>>>>>> d39d8112d19128a4eaf4eec5f34480c470b880ef
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+<<<<<<< HEAD
     "@imagekit/nodejs": "^7.1.1",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
@@ -25,5 +35,16 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.10"
+=======
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.3",
+    "nodemon": "^3.1.10",
+    "socket.io": "^4.8.1"
+>>>>>>> d39d8112d19128a4eaf4eec5f34480c470b880ef
   }
 }

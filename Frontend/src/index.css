@@ -3,6 +3,7 @@
 @import "tailwindcss";
 
 *{
+<<<<<<< HEAD
     font-family: "Outfit", sans-serif;
 }
 
@@ -11,4 +12,11 @@
     --color-primary-dark: #1f58d8;
     --color-light: #f1f5f9;
     --color-borderColor: #c4c7d2;
+=======
+  font-family: "Outfit", sans-serif;
+}
+
+::-webkit-scrollbar{
+  display: none;
+>>>>>>> d39d8112d19128a4eaf4eec5f34480c470b880ef
 }
